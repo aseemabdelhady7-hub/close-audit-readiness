@@ -1,0 +1,12 @@
+{
+  "name": "Finance Talks — Close & Audit Readiness",
+  "short_name": "Finance Talks",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f1",
+  "theme_color": "#11302a",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,63 @@
+name: ملاحظة أو مشكلة / Feedback or problem
+description: صف المشكلة بمثال وهمي. Describe the problem with a made-up example.
+title: '[ملاحظة / Feedback] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## ⚠️ لا ترفع أي بيانات أو ملفات حقيقية
+        هذه الصفحة **علنية** ويراها الجميع، وقد تبقى نسخة منها حتى بعد الحذف.
+        لا ترفق ميزان مراجعة أو نسخة احتياطية أو لقطة شاشة فيها أرقام أو أسماء من شركتك. استخدم مثالًا وهميًا.
+
+        ## ⚠️ Do not upload any real data or files
+        This page is **public**, and copies may remain even after deletion.
+        Do not attach a trial balance, a backup, or a screenshot showing figures or names from your company. Use a made-up example.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: نوع المشكلة / Type
+      options:
+        - رقم أو نتيجة غير صحيحة / Wrong figure or result
+        - ملف لا يُقرأ / File cannot be read
+        - الأداة تتوقف أو بطيئة / Crash or slowness
+        - الشكل أو اللغة / Display or language
+        - الحفظ أو كلمة السر / Saving or password
+        - اقتراح / Suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: الخطوات / Steps
+      description: ماذا فعلت، وماذا توقعت، وماذا حدث؟ بأرقام وهمية. What did you do, expect and see? Use made-up numbers.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: المتصفح / Browser
+      options:
+        - Chrome
+        - Edge
+        - Safari
+        - Firefox
+        - آخر / Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: رقم نسخة الأداة / Tool version
+      description: من صفحة «عن الأداة». From the About page.
+      placeholder: 0.1.0
+  - type: checkboxes
+    id: no-real-data
+    attributes:
+      label: تأكيد / Confirmation
+      options:
+        - label: لا توجد هنا أي بيانات أو ملفات حقيقية. / There is no real data or file in this issue.
+          required: true

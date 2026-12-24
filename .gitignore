@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-offline/
+release/
+test-results*/
+playwright-report/
+shots/
+*.ftcar
+*.xls
+*.xlsx
+*.csv
+!tests/fixtures/**
+.env*
+.claude/

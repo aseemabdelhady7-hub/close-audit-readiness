@@ -1,0 +1,81 @@
+/*
+ * The only file with colours. Everything else uses these variables (a test enforces it).
+ * Green is the auditor's tick: verified and primary. Amber needs attention, red blocks.
+ */
+:root {
+  color-scheme: light;
+  --bg: #eef2f1;
+  --surface: #ffffff;
+  --surface-sunken: #f5f8f7;
+  --ink: #13211d;
+  --ink-muted: #51645e;
+  --line: #d3dcd9;
+  --line-strong: #83958f;
+  --accent: #0c6650;
+  --accent-hover: #094f3e;
+  --on-accent: #ffffff;
+  --accent-soft: #dcede7;
+  --warn: #8a5300;
+  --warn-soft: #fdf0d9;
+  --danger: #ab2b20;
+  --danger-hover: #8a2118;
+  --danger-soft: #fbe6e3;
+  --rail: #11302a;
+  --rail-ink: #dfebe7;
+  --rail-muted: #9dbab1;
+  --rail-active: #1f4a40;
+  --backdrop: rgb(10 24 20 / 0.5);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0e1614;
+  --surface: #17211e;
+  --surface-sunken: #111a18;
+  --ink: #e5edea;
+  --ink-muted: #9fb1ab;
+  --line: #2b3935;
+  --line-strong: #6f847d;
+  --accent: #5cc7a6;
+  --accent-hover: #7bd6b9;
+  --on-accent: #06231a;
+  --accent-soft: #17352c;
+  --warn: #efb65b;
+  --warn-soft: #33270f;
+  --danger: #f28b7f;
+  --danger-hover: #f7a79d;
+  --danger-soft: #3a1a17;
+  --rail: #0a1210;
+  --rail-ink: #dfebe7;
+  --rail-muted: #8ba69d;
+  --rail-active: #1a2d27;
+  --backdrop: rgb(0 0 0 / 0.65);
+}
+
+/* Same values as [data-theme='dark'], for "match device". */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --bg: #0e1614;
+    --surface: #17211e;
+    --surface-sunken: #111a18;
+    --ink: #e5edea;
+    --ink-muted: #9fb1ab;
+    --line: #2b3935;
+    --line-strong: #6f847d;
+    --accent: #5cc7a6;
+    --accent-hover: #7bd6b9;
+    --on-accent: #06231a;
+    --accent-soft: #17352c;
+    --warn: #efb65b;
+    --warn-soft: #33270f;
+    --danger: #f28b7f;
+    --danger-hover: #f7a79d;
+    --danger-soft: #3a1a17;
+    --rail: #0a1210;
+    --rail-ink: #dfebe7;
+    --rail-muted: #8ba69d;
+    --rail-active: #1a2d27;
+    --backdrop: rgb(0 0 0 / 0.65);
+  }
+}

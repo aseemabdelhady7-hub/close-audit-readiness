@@ -1,0 +1,40 @@
+{
+  "name": "close-audit-readiness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finance Talks — Close & Audit Readiness. Private, in-browser trial balance review.",
+  "license": "Apache-2.0",
+  "author": "Aseem Abdelhady",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build:web": "vite build",
+    "build:offline": "vite build --mode offline",
+    "build": "npm run typecheck && npm run build:web && npm run build:offline",
+    "package": "node scripts/package-release.mjs",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:privacy": "node scripts/scan-build.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "5.3.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "fflate": "0.8.4",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
